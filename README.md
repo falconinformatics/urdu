@@ -312,6 +312,10 @@ To develop a comprehensive computational foundation for Urdu language technologi
 
 URDU seeks to contribute to the continued digitization, accessibility, preservation, and technological application of Urdu through an extensible Python ecosystem.
 
+### Contact
+
+Falcon Informatics: [info@falconinformatics.com](mailto:info@falconinformatics.com)
+
 ### License
 
 GNU General Public License v3.0 or later. See [LICENSE](https://github.com/falconinformatics/urdu/blob/main/LICENSE).

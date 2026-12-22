@@ -10,7 +10,7 @@ readme = "README.md"
 requires-python = ">=3.8"
 license = "GPL-3.0-or-later"
 license-files = ["LICENSE"]
-authors = [{ name = "Falcon Informatics" }]
+authors = [{ name = "Falcon Informatics", email = "info@falconinformatics.com" }]
 keywords = ["urdu", "nlp", "natural language processing", "computational linguistics", "transliteration", "roman urdu", "unicode", "rtl"]
 classifiers = [
     "Development Status :: 1 - Planning",
